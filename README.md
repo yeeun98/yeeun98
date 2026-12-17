@@ -5,7 +5,9 @@
 [이력서](https://yeeun98.github.io/resume/) · [블로그](https://velog.io/@qjspdl/posts)
 
 **Stack**
+
 TypeScript · Next.js · React · Vue.js · TanStack Query · Zustand · Pinia · Vitest · Storybook · Turborepo
 
 **Projects**
+
 - 카츠랭 — [katsurank.kr](https://www.katsurank.kr/)
