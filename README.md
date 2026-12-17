@@ -6,9 +6,11 @@
 
 **Stack**
 
-Language · Framework — TypeScript · Next.js · React · Vue.js<br>
-State · Data — TanStack Query · Zustand · Pinia<br>
-Test · Tooling — Vitest · Storybook · Turborepo
+<table>
+<tr><td><b>Language · Framework</b></td><td>TypeScript · Next.js · React · Vue.js</td></tr>
+<tr><td><b>State · Data</b></td><td>TanStack Query · Zustand · Pinia</td></tr>
+<tr><td><b>Test · Tooling</b></td><td>Vitest · Storybook · Turborepo</td></tr>
+</table>
 
 **Projects**
 
