@@ -2,7 +2,7 @@
 
 사용자의 화면과 운영자의 화면을 함께 만드는 4년차 프론트엔드 개발자입니다.
 
-**[이력서 보기 →](https://yeeun98.github.io/resume/)** · [블로그](https://velog.io/@qjspdl/posts)
+**[이력서](https://yeeun98.github.io/resume/)** · [블로그](https://velog.io/@qjspdl/posts)
 
 **Stack**
 
