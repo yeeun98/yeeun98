@@ -11,7 +11,3 @@
 <tr><td><b>State · Data</b></td><td>TanStack Query · Zustand · Pinia</td></tr>
 <tr><td><b>Test · Tooling</b></td><td>Vitest · Storybook · Turborepo</td></tr>
 </table>
-
-**Projects**
-
-- 카츠랭 — [katsurank.kr](https://www.katsurank.kr/)
